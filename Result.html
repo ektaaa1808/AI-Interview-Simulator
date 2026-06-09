@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Interview Result</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Your Interview Analysis</h1>
+
+    <div class="card">
+
+        <h2>Confidence Score: {{ confidence }}%</h2>
+
+        <h2>Communication Score: {{ communication }}%</h2>
+
+        <h2>Word Count: {{ words }}</h2>
+
+    </div>
+
+    <br>
+
+    <a href="/interview">
+        <button>Try Another Question</button>
+    </a>
+
+</div>
+
+</body>
+
+</html>
